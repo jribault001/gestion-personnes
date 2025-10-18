@@ -1,0 +1,7 @@
+# Dans votre dossier de projet
+git init
+git add .
+git commit -m "Application de gestion de personnes - Prêt pour Render"
+git branch -M main
+git remote add origin https://github.com/jribault001/gestion-personnes.git
+git push -u origin main
